@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Brief description of the page for search engines and previews." />
+  <meta name="theme-color" content="#0d6efd" />
+
+  <title>Your Page Title</title>
+
+  <!-- Favicon & touch icons (place actual files in /assets or adjust paths) -->
+  <link rel="icon" href="/assets/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+
+  <!-- Preconnect / performance hints (optional) -->
+  <!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/css/styles.css" />
+
+  <!-- SEO / Social preview (Open Graph & Twitter Card) -->
+  <meta property="og:title" content="Your Page Title" />
+  <meta property="og:description" content="Short description for social previews." />
+  <meta property="og:image" content="/assets/og-image.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Optional: Manifest for PWAs -->
+  <!-- <link rel="manifest" href="/site.webmanifest"> -->
+</head>
+<body>
+  <header role="banner">
+    <nav aria-label="Main navigation">
+      <!-- Navigation links -->
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <h1>Page heading</h1>
+    <p>Starter content — replace this with your app or page content.</p>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; <span id="year"></span> Your Name or Company</p>
+  </footer>
+
+  <!-- Utility: small inline script to update year -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Your app script (deferred so it doesn't block rendering) -->
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
+
