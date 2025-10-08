@@ -22,7 +22,7 @@
   <!-- SEO / Social preview (Open Graph & Twitter Card) -->
   <meta property="og:title" content="Your Page Title" />
   <meta property="og:description" content="Short description for social previews." />
-  <meta property="og:image" content="/assets/og-image.png" />
+  <meta property="og:imagess" content="/assets/og-image.png" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
 
